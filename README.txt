@@ -61,3 +61,4 @@ This is a clean, complete Maven backend starter based on the project details ava
 (group/package names and DTO fields). The MySQL password is intentionally a placeholder.
 Your teacher's exact additional requirements were not visible in the screenshot, so compare
 the included classes/endpoints with the teacher's instructions before submission.
+
